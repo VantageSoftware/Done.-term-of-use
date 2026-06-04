@@ -1,5 +1,5 @@
 Terms of Use
- Last updated: [Month Day, Year]
+ Last updated: 06-05-2026
 1. Agreement
 These Terms of Use (“Terms”) are a legal agreement between you and Vantage Software, governing your use of the Done. mobile application and related services (the “App”).
 By downloading, installing, or using the App, you agree to these Terms. If you do not agree, do not use the App.
@@ -70,7 +70,7 @@ Disputes:
 * Others: Exclusive jurisdiction in the courts of [City, Country], unless applicable law requires otherwise.
 You may also use applicable small-claims court procedures.
 17. Changes to these Terms
-We may update these Terms. We will post the updated version at [your terms URL] and update the “Last updated” date. Continued use after changes become effective constitutes acceptance, where permitted by law. If you do not agree, stop using the App.
+We may update these Terms. We will post the updated version at https://github.com/VantageSoftware/Done.-term-of-use and update the “Last updated” date. Continued use after changes become effective constitutes acceptance, where permitted by law. If you do not agree, stop using the App.
 18. Miscellaneous
 * Entire agreement: These Terms and the Privacy Policy are the entire agreement regarding the App.
 * Severability: If any provision is unenforceable, the rest remains in effect.
